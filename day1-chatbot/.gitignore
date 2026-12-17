@@ -1,0 +1,14 @@
+# Secrets
+.env
+**/.env
+
+# Virtual environments
+.venv/
+**/.venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
